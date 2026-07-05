@@ -1,0 +1,16 @@
+__pycache__
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.venv/
+.git
+.gitignore
+*.md
+.dockerignore
+docker-compose.yml
+uploads/
+*.log
+.DS_Store
+Thumbs.db
